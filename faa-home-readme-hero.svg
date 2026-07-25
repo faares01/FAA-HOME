@@ -1,0 +1,164 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="0" x2="1160" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08080A"/>
+      <stop offset="1" stop-color="#050506"/>
+    </linearGradient>
+
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(857 40) rotate(125) scale(430 500)">
+      <stop stop-color="#A98BFF" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#A98BFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(250 390) rotate(-40) scale(360 300)">
+      <stop stop-color="#6F5DFF" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#6F5DFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#FFFFFF" stop-opacity=".04"/>
+      <stop offset=".5" stop-color="#B49CFF" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".04"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#000000" flood-opacity=".48"/>
+    </filter>
+
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+
+    <clipPath id="frameClip">
+      <rect x="670" y="66" width="515" height="288" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="420" rx="30" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="30" fill="url(#glowA)"/>
+  <rect width="1280" height="420" rx="30" fill="url(#glowB)"/>
+  <rect x=".5" y=".5" width="1279" height="419" rx="29.5" stroke="#FFFFFF" stroke-opacity=".07"/>
+
+  <!-- subtle grain-like dots -->
+  <g opacity=".10" fill="#FFFFFF">
+    <circle cx="56" cy="70" r=".7"/><circle cx="122" cy="113" r=".55"/><circle cx="196" cy="44" r=".55"/>
+    <circle cx="308" cy="82" r=".6"/><circle cx="391" cy="50" r=".55"/><circle cx="492" cy="112" r=".5"/>
+    <circle cx="585" cy="59" r=".55"/><circle cx="623" cy="152" r=".55"/><circle cx="1188" cy="94" r=".55"/>
+    <circle cx="1095" cy="56" r=".5"/><circle cx="1007" cy="130" r=".55"/><circle cx="1162" cy="311" r=".5"/>
+    <circle cx="519" cy="334" r=".5"/><circle cx="424" cy="379" r=".55"/><circle cx="94" cy="332" r=".55"/>
+  </g>
+
+  <!-- Left content -->
+  <g>
+    <circle cx="87" cy="89" r="5" fill="#B69CFF"/>
+    <circle cx="87" cy="89" r="15" fill="#B69CFF" opacity=".08" filter="url(#softGlow)"/>
+    <text x="105" y="94" fill="#A4A4AD" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="14" font-weight="700" letter-spacing="3.2">FAA / HOME</text>
+
+    <text x="74" y="177" fill="#F5F5F7" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="62" font-weight="600" letter-spacing="-3.2">same internet.</text>
+    <text x="74" y="236" fill="#F5F5F7" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="62" font-weight="600" letter-spacing="-3.2">better entrance.</text>
+
+    <text x="77" y="278" fill="#75757F" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="17" font-weight="400">A customizable new tab that actually feels like yours.</text>
+
+    <!-- pills -->
+    <g transform="translate(75 316)">
+      <rect width="124" height="35" rx="17.5" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
+      <text x="62" y="22" text-anchor="middle" fill="#A3A3AD" font-family="Inter, Segoe UI, Arial, sans-serif"
+            font-size="12" font-weight="600">customizable</text>
+
+      <g transform="translate(134 0)">
+        <rect width="106" height="35" rx="17.5" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
+        <text x="53" y="22" text-anchor="middle" fill="#A3A3AD" font-family="Inter, Segoe UI, Arial, sans-serif"
+              font-size="12" font-weight="600">local-first</text>
+      </g>
+
+      <g transform="translate(250 0)">
+        <rect width="125" height="35" rx="17.5" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".07"/>
+        <text x="62.5" y="22" text-anchor="middle" fill="#A3A3AD" font-family="Inter, Segoe UI, Arial, sans-serif"
+              font-size="12" font-weight="600">Chromium</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Divider -->
+  <rect x="628" y="54" width="1" height="312" fill="url(#lineGrad)"/>
+
+  <!-- Product preview -->
+  <g filter="url(#shadow)">
+    <rect x="670" y="66" width="515" height="288" rx="24" fill="#0A0A0D" stroke="#FFFFFF" stroke-opacity=".085"/>
+  </g>
+
+  <g clip-path="url(#frameClip)">
+    <!-- top bar -->
+    <rect x="670" y="66" width="515" height="48" fill="#0C0C0F"/>
+    <circle cx="693" cy="90" r="4" fill="#B69CFF"/>
+    <text x="706" y="94" fill="#92929C" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="10.5" font-weight="700" letter-spacing="1.6">FAA / HOME</text>
+
+    <circle cx="1146" cy="90" r="10" fill="#FFFFFF" fill-opacity=".035"/>
+    <path d="M1142 90h8M1146 86v8" stroke="#71717B" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- greeting -->
+    <text x="704" y="145" fill="#696973" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="11.5">good evening, faa.</text>
+    <text x="704" y="181" fill="#F0F0F3" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="29" font-weight="600" letter-spacing="-1.2">your little control room.</text>
+    <text x="704" y="201" fill="#585862" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="10.5">dramatic name. very normal links.</text>
+
+    <!-- search -->
+    <rect x="704" y="219" width="447" height="47" rx="14" fill="#101014" stroke="#FFFFFF" stroke-opacity=".07"/>
+    <circle cx="726" cy="242.5" r="6" stroke="#666670" stroke-width="1.3"/>
+    <path d="M730.5 247l5 5" stroke="#666670" stroke-width="1.3" stroke-linecap="round"/>
+    <text x="746" y="246" fill="#575761" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="10.5">Search or type a shortcut…</text>
+    <rect x="1092" y="229" width="46" height="27" rx="8" fill="#15151A" stroke="#FFFFFF" stroke-opacity=".06"/>
+    <text x="1115" y="246" text-anchor="middle" fill="#696973" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="9.5" font-weight="600">Ctrl K</text>
+
+    <!-- shortcut cards -->
+    <text x="705" y="292" fill="#777781" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="9" font-weight="700" letter-spacing="1.4">YOUR PLACES</text>
+
+    <g transform="translate(704 306)">
+      <g>
+        <rect width="104" height="70" rx="14" fill="#FFFFFF" fill-opacity=".018" stroke="#FFFFFF" stroke-opacity=".065"/>
+        <rect x="11" y="10" width="27" height="27" rx="8" fill="#15151A"/>
+        <circle cx="24.5" cy="23.5" r="5.5" fill="#B69CFF" opacity=".9"/>
+        <text x="11" y="57" fill="#BEBEC5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="600">FAA2</text>
+      </g>
+
+      <g transform="translate(113 0)">
+        <rect width="104" height="70" rx="14" fill="#FFFFFF" fill-opacity=".018" stroke="#FFFFFF" stroke-opacity=".065"/>
+        <rect x="11" y="10" width="27" height="27" rx="8" fill="#15151A"/>
+        <text x="24.5" y="27" text-anchor="middle" fill="#D4D4D8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">F</text>
+        <text x="11" y="57" fill="#BEBEC5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="600">FAAA.SPACE</text>
+      </g>
+
+      <g transform="translate(226 0)">
+        <rect width="104" height="70" rx="14" fill="#FFFFFF" fill-opacity=".018" stroke="#FFFFFF" stroke-opacity=".065"/>
+        <rect x="11" y="10" width="27" height="27" rx="8" fill="#15151A"/>
+        <path d="M19 18.5h11v10H19z" stroke="#8D8D97" stroke-width="1.1"/>
+        <path d="M21.5 16v5M27.5 16v5" stroke="#8D8D97" stroke-width="1.1"/>
+        <text x="11" y="57" fill="#BEBEC5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="600">Bookmarks</text>
+      </g>
+
+      <g transform="translate(339 0)">
+        <rect width="104" height="70" rx="14" fill="#FFFFFF" fill-opacity=".018" stroke="#FFFFFF" stroke-opacity=".065"/>
+        <rect x="11" y="10" width="27" height="27" rx="8" fill="#15151A"/>
+        <path d="M18.5 23.5h12M24.5 17.5v12" stroke="#8D8D97" stroke-width="1.1" stroke-linecap="round"/>
+        <text x="11" y="57" fill="#BEBEC5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="600">Add place</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- tiny footer -->
+  <text x="1185" y="390" text-anchor="end" fill="#3F3F47" font-family="Inter, Segoe UI, Arial, sans-serif"
+        font-size="10" letter-spacing="1.2">BUILT BY FAA</text>
+</svg>
