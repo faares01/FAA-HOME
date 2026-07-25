@@ -3,7 +3,7 @@
 <h1 align="center">FAA HOME</h1>
 
 
-<h2 align="center"> > Your browser, but actually useful.</h2>
+<h2 align="center"> ⤷ ゛Your browser, but actually useful. ˎˊ˗ </h2>
 
 FAA HOME is a customizable New Tab replacement built to turn an empty browser tab into a clean personal workspace.
 
