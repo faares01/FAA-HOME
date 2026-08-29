@@ -12,7 +12,7 @@ No ads.
 No unnecessary noise.
 
 Just your places, your tools, your layout.
-
+![Views](https://api.visitorbadge.io/api/VisitorHit?user=faares01&repo=FAA-HOME&label=VIEWS&countColor=%237B1E7A)
 ---
 
 ## ✦ What is FAA HOME?
